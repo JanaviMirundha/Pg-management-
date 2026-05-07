@@ -1,0 +1,21 @@
+# === Frontend ===
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# === Backend ===
+backend/target/
+backend/.mvn/
+backend/*.iml
+backend/.idea/
+
+# === IDE ===
+.idea/
+.vscode/
+*.iml
+*.class
+
+# === OS ===
+.DS_Store
+Thumbs.db
